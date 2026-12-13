@@ -1,6 +1,6 @@
 [![R Pranav Menon — Computer Engineering at Queen’s University Belfast. Python and C++. A kart circles a timing-board track.](kart-circuit.gif)](https://pranavmenon.vercel.app/)
 
-I’m interested in firmware and embedded systems, and I’m exploring cryptography and cybersecurity.
+Comp. Sci. Engineer! I’m interested in firmware and embedded systems,software designing and more! and I’m exploring cryptography and cybersecurity.
 
 [Visit my portfolio](https://pranavmenon.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/pranav-m5)
 
