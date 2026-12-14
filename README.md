@@ -1,8 +1,42 @@
 [![R Pranav Menon — Computer Engineering at Queen’s University Belfast. Python and C++. A kart circles a timing-board track.](kart-circuit.gif)](https://pranavmenon.vercel.app/)
 
-Comp. Sci. Engineer! I’m interested in firmware and embedded systems,software designing and more! and I’m exploring cryptography and cybersecurity.
+I’m interested in firmware and embedded systems, and I’m exploring cryptography and cybersecurity.
 
 [Visit my portfolio](https://pranavmenon.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/pranav-m5)
+
+## About me
+
+```cpp
+struct Developer {
+    const char* name;
+    const char* degree;
+    const char* university;
+    const char* languages[3];
+    const char* interests[3];
+};
+
+constexpr Developer pranav{
+    "R Pranav Menon",
+    "BEng Computer Engineering",
+    "Queen’s University Belfast",
+    {"C++", "Python", "SQL"},
+    {"Embedded systems", "Cryptography", "Cybersecurity"}
+};
+```
+
+## Tech stack
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/cplusplus/cplusplus-original.svg" width="36" height="36" alt="C++" title="C++">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" width="36" height="36" alt="Python" title="Python">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/javascript/javascript-original.svg" width="36" height="36" alt="JavaScript" title="JavaScript">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/mysql/mysql-original.svg" width="36" height="36" alt="MySQL" title="MySQL">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/streamlit/streamlit-original.svg" width="36" height="36" alt="Streamlit" title="Streamlit">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" width="36" height="36" alt="Git" title="Git">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/vscode/vscode-original.svg" width="36" height="36" alt="VS Code" title="VS Code">
+</p>
+
+C++ · Python · JavaScript · MySQL · Streamlit · Git · VS Code
 
 ## Featured projects
 
